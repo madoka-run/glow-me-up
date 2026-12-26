@@ -342,4 +342,4 @@ Reactは今回は使わず、Rails標準の機能で完成させることを優�
 
 ### 画面遷移図
 git checkout -b feature/screen-transition
-[Glow Me Up 画面遷移図](https://www.figma.com/design/jCBiI8YG73RNTI5WeIwkC8/Glow-Me-Up-%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3?node-id=0-1&t=ZOtj8eSP9MzHHBxE-1)
+[Glow Me Up 画面遷移図]([https://www.figma.com/design/jCBiI8YG73RNTI5WeIwkC8/Glow-Me-Up-%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3?node-id=0-1&t=ZOtj8eSP9MzHHBxE-1](https://www.figma.com/design/jCBiI8YG73RNTI5WeIwkC8/Glow-Me-Up-%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3?node-id=0-1&t=r3P85vZ12TUjJvcb-1))
